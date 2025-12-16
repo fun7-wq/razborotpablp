@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Психологический Портрет: NEGATIVE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .section-card {
+            transition: all 0.3s ease;
+        }
+
+        .section-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+            border-color: rgba(99, 102, 241, 0.3);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569; 
+        }
+
+        .typewriter h1 {
+            overflow: hidden; 
+            white-space: nowrap; 
+            margin: 0 auto; 
+            animation: typing 3.5s steps(40, end);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-900 text-slate-200 p-4 md:p-8 antialiased selection:bg-indigo-500 selection:text-white">
+
+    <div class="max-w-6xl mx-auto">
+        
+        <!-- Header / Dossier Top -->
+        <header class="mb-12 text-center md:text-left border-b border-slate-700 pb-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+                <div>
+                    <div class="flex items-center gap-2 text-red-500 font-mono text-sm mb-2 tracking-widest uppercase animate-pulse">
+                        <i data-lucide="alert-triangle" class="w-4 h-4"></i>
+                        Confidential // Analysis Report
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-bold text-white mb-2 tracking-tight">Субъект: <span class="text-indigo-400">NEGATIVE</span></h1>
+                    <p class="text-xl text-slate-400">Расширенный психологический портрет</p>
+                </div>
+                <div class="bg-slate-800/50 p-4 rounded-lg border border-slate-700 font-mono text-xs text-slate-400 w-full md:w-auto">
+                    <p>STATUS: <span class="text-red-400">HIGH RISK</span></p>
+                    <p>TYPE: <span class="text-indigo-300">NARCISSISTIC / ANTISOCIAL</span></p>
+                    <p>ID: #NEG-2023-ANALYSIS</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Summary Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-12">
+            <!-- Left Column: Core Traits -->
+            <div class="md:col-span-8 space-y-6">
+                <div class="glass-panel p-6 rounded-xl border-l-4 border-red-500">
+                    <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+                        <i data-lucide="fingerprint" class="w-6 h-6 text-red-500"></i>
+                        Основные личностные черты
+                    </h2>
+                    <p class="text-lg leading-relaxed text-slate-300">
+                        Сложная, противоречивая личность, демонстрирующая признаки <strong class="text-white bg-red-500/10 px-1 rounded">нарциссического расстройства личности</strong> с выраженными антисоциальными тенденциями. Это харизматичный манипулятор, скрывающий глубокую враждебность и цинизм под маской философа и романтика.
+                    </p>
+                </div>
+
+                <!-- Intellectual Profile -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 section-card">
+                        <h3 class="text-lg font-bold text-emerald-400 mb-4 flex items-center gap-2">
+                            <i data-lucide="brain-circuit" class="w-5 h-5"></i>
+                            Интеллект: Сильные стороны
+                        </h3>
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 mt-1"></i><span><strong>Аналитическое мышление:</strong> Глубокие размышления о морали и философии.</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 mt-1"></i><span><strong>Эрудиция:</strong> Знание литературы, мифов, кино.</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 mt-1"></i><span><strong>Риторика:</strong> Мастер убеждения и красивых слов.</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 mt-1"></i><span><strong>Организация:</strong> Управление сообществами и проектами.</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 section-card">
+                        <h3 class="text-lg font-bold text-orange-400 mb-4 flex items-center gap-2">
+                            <i data-lucide="alert-circle" class="w-5 h-5"></i>
+                            Интеллект: Слабые стороны
+                        </h3>
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="flex items-start gap-2"><i data-lucide="x" class="w-4 h-4 text-orange-500 mt-1"></i><span><strong>Субъективность:</strong> Выдает мнения за истину.</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="x" class="w-4 h-4 text-orange-500 mt-1"></i><span><strong>Отрицание ошибок:</strong> Всегда находит оправдания.</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="x" class="w-4 h-4 text-orange-500 mt-1"></i><span><strong>Перфекционизм:</strong> Инструмент контроля и критики других.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Moral Profile -->
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 relative overflow-hidden section-card">
+                    <div class="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-indigo-500 rounded-full blur-3xl opacity-20"></div>
+                    <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                        <i data-lucide="scale" class="w-6 h-6 text-indigo-400"></i>
+                        2. Морально-этический профиль
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="bg-slate-900/50 p-4 rounded-lg border-l-2 border-indigo-500">
+                            <h4 class="font-bold text-indigo-300 mb-2">Философия "Выживания"</h4>
+                            <p class="text-slate-300 text-sm italic mb-2">"Когда ты вынужден в целях своей безопасности вытворять всякие гнусности, то это неким образом оправдывает человека..."</p>
+                            <p class="text-slate-400 text-xs">Это циничное убеждение служит маской для враждебности. Субъект не жертва, а творец конфликтов.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-200 mb-2">Отношение к насилию</h4>
+                            <ul class="list-disc list-inside text-sm text-slate-300 space-y-1 marker:text-indigo-500">
+                                <li>Апеллирует к "самообороне" или прошлым конфликтам как оправданию.</li>
+                                <li>Отсутствие подлинного раскаяния, использование юмора для обесценивания.</li>
+                                <li>Нарратив "плохого парня", который "вынужден" быть жестким.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manipulation Tactics -->
+                <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-xl border border-slate-700 section-card">
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                        <i data-lucide="users" class="w-6 h-6 text-purple-400"></i>
+                        3. Социальная динамика и манипуляции
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 bg-slate-900/80 rounded-lg border border-slate-700/50">
+                            <h4 class="font-bold text-purple-300 text-sm mb-2 flex items-center gap-2"><i data-lucide="heart-handshake" class="w-4 h-4"></i> Флирт как власть</h4>
+                            <p class="text-xs text-slate-400">Использует комплименты ("У тебя самая красивая ава") для привязки, затем резко переходит к критике.</p>
+                        </div>
+                        <div class="p-4 bg-slate-900/80 rounded-lg border border-slate-700/50">
+                            <h4 class="font-bold text-purple-300 text-sm mb-2 flex items-center gap-2"><i data-lucide="crown" class="w-4 h-4"></i> Избранность</h4>
+                            <p class="text-xs text-slate-400">Создает "тайные союзы" и присваивает роли ("Ты Цирцея"), выделяя фаворитов.</p>
+                        </div>
+                        <div class="p-4 bg-slate-900/80 rounded-lg border border-slate-700/50">
+                            <h4 class="font-bold text-purple-300 text-sm mb-2 flex items-center gap-2"><i data-lucide="ghost" class="w-4 h-4"></i> Буллинг-"дружба"</h4>
+                            <p class="text-xs text-slate-400">Маскирует агрессию под шутки ("Сдаюсь, ты душный"), высмеивая жертву публично.</p>
+                        </div>
+                        <div class="p-4 bg-slate-900/80 rounded-lg border border-slate-700/50">
+                            <h4 class="font-bold text-purple-300 text-sm mb-2 flex items-center gap-2"><i data-lucide="refresh-cw" class="w-4 h-4"></i> Инверсия</h4>
+                            <p class="text-xs text-slate-400">Обвиняет жертву в собственных грехах ("Это он обо мне плохо говорит").</p>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- New Section: Emotions & Sexuality -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 section-card">
+                         <h3 class="text-lg font-bold text-pink-400 mb-4 flex items-center gap-2">
+                            <i data-lucide="activity" class="w-5 h-5"></i>
+                            4. Эмоции
+                        </h3>
+                        <div class="space-y-3 text-sm text-slate-300">
+                            <p><strong class="text-white">Амбивалентность:</strong> Мгновенная смена от "романтика" к "цинику". Смайлики <code>)</code> как маска агрессии.</p>
+                            <p><strong class="text-white">Нарциссизм:</strong> Позиция жертвы ("Меня назвали крысой") для самоутверждения.</p>
+                            <p><strong class="text-white">Эмпатия:</strong> Отсутствует. Жалость используется как инструмент ("Жалко бездомного кота" — демонстрация добродетели).</p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 section-card">
+                         <h3 class="text-lg font-bold text-pink-400 mb-4 flex items-center gap-2">
+                            <i data-lucide="flame" class="w-5 h-5"></i>
+                            5. Сексуальность
+                        </h3>
+                         <div class="space-y-3 text-sm text-slate-300">
+                            <p><strong class="text-white">Оружие:</strong> Сексуальное внимание для контроля и иерархии.</p>
+                            <p><strong class="text-white">Объективация:</strong> Оценка женщин по внешности.</p>
+                            <p><strong class="text-white">Демонстрация:</strong> Рассказы о победах ("За мной бы все бегали"). Цель — не отношения, а власть.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Sidebar / Meta / Checklist -->
+            <div class="md:col-span-4 space-y-6">
+                
+                <!-- Quick Warning Card -->
+                <div class="bg-red-900/20 border border-red-500/50 p-6 rounded-xl backdrop-blur-sm">
+                    <h3 class="text-red-400 font-bold mb-4 flex items-center gap-2 uppercase tracking-wide text-sm">
+                        <i data-lucide="siren" class="w-5 h-5"></i>
+                        Патологические маркеры
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="text-xs font-bold text-slate-400 uppercase mb-2">Антисоциальное расстройство</h4>
+                            <div class="space-y-1">
+                                <div class="flex items-center gap-2 text-sm text-slate-300"><i data-lucide="check-square" class="w-4 h-4 text-red-500"></i> Пренебрежение правами</div>
+                                <div class="flex items-center gap-2 text-sm text-slate-300"><i data-lucide="check-square" class="w-4 h-4 text-red-500"></i> Отсутствие вины</div>
+                                <div class="flex items-center gap-2 text-sm text-slate-300"><i data-lucide="check-square" class="w-4 h-4 text-red-500"></i> Манипуляции и ложь</div>
+                                <div class="flex items-center gap-2 text-sm text-slate-300"><i data-lucide="check-square" class="w-4 h-4 text-red-500"></i> Конфликтность</div>
+                            </div>
+                        </div>
+                        <div class="h-px bg-red-500/30"></div>
+                        <div>
+                            <h4 class="text-xs font-bold text-slate-400 uppercase mb-2">Нарциссическое расстройство</h4>
+                            <div class="space-y-1">
+                                <div class="flex items-center gap-2 text-sm text-slate-300"><i data-lucide="check-square" class="w-4 h-4 text-orange-500"></i> Грандиозность</div>
+                                <div class="flex items-center gap-2 text-sm text-slate-300"><i data-lucide="check-square" class="w-4 h-4 text-orange-500"></i> Жажда восхищения</div>
+                                <div class="flex items-center gap-2 text-sm text-slate-300"><i data-lucide="check-square" class="w-4 h-4 text-orange-500"></i> Недостаток эмпатии</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- True Motivations -->
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 section-card">
+                    <h3 class="text-lg font-bold text-blue-400 mb-4 flex items-center gap-2">
+                        <i data-lucide="search" class="w-5 h-5"></i>
+                        Истинные мотивации
+                    </h3>
+                    
+                    <div class="mb-4">
+                        <span class="text-xs font-mono text-slate-500 uppercase block mb-1">Маска (Persona)</span>
+                        <p class="text-sm text-slate-300 italic">"Философ-бунтарь, создающий честное пространство."</p>
+                    </div>
+
+                    <div class="relative pl-4 border-l-2 border-blue-500">
+                        <span class="text-xs font-mono text-blue-400 uppercase block mb-1">Реальность</span>
+                        <ul class="space-y-2 text-sm text-slate-300">
+                            <li>• Жажда абсолютного контроля.</li>
+                            <li>• Страх слабости и уязвимости.</li>
+                            <li>• Глубокое одиночество.</li>
+                            <li>• Отказ от ответственности.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Relationship Patterns -->
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 section-card">
+                    <h3 class="text-lg font-bold text-teal-400 mb-4 flex items-center gap-2">
+                        <i data-lucide="git-merge" class="w-5 h-5"></i>
+                        Паттерны связей
+                    </h3>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex justify-between items-center border-b border-slate-700 pb-2">
+                            <span class="text-slate-400">С женщинами</span>
+                            <span class="text-slate-200 text-right">Качели: "Богиня" ↔ "Душная"</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-slate-700 pb-2">
+                            <span class="text-slate-400">С мужчинами</span>
+                            <span class="text-slate-200 text-right">Конкуренция, вербовка</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-400">С уязвимыми</span>
+                            <span class="text-slate-200 text-right">Использование как ресурса</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Additional Analysis Sections Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <!-- Internet/Anonymity -->
+            <div class="bg-slate-800 p-5 rounded-lg border border-slate-700 section-card">
+                <h4 class="font-bold text-slate-200 mb-2 flex gap-2 items-center"><i data-lucide="globe" class="w-4 h-4 text-indigo-400"></i> Интернет & Фейки</h4>
+                <p class="text-sm text-slate-400 mb-2">Владеет фейками для манипуляций. "Цензуру не пройдем" — бравада нарушением норм, скрывающая страх реального бана.</p>
+            </div>
+            
+            <!-- Work/Power -->
+            <div class="bg-slate-800 p-5 rounded-lg border border-slate-700 section-card">
+                <h4 class="font-bold text-slate-200 mb-2 flex gap-2 items-center"><i data-lucide="briefcase" class="w-4 h-4 text-indigo-400"></i> Власть & Делегирование</h4>
+                <p class="text-sm text-slate-400 mb-2">Стремится к администрированию. Делегирует работу ("Юля, найди гифки"), но присваивает заслуги. Позиция "незаменимого".</p>
+            </div>
+
+            <!-- Identity -->
+            <div class="bg-slate-800 p-5 rounded-lg border border-slate-700 section-card">
+                <h4 class="font-bold text-slate-200 mb-2 flex gap-2 items-center"><i data-lucide="user-x" class="w-4 h-4 text-indigo-400"></i> Кризис Идентичности</h4>
+                <p class="text-sm text-slate-400 mb-2">Бинарное мышление (свои/враги). Частая смена масок ("Агент 007", "Психопат"). Ролевая игра как способ существования.</p>
+            </div>
+        </div>
+
+        <!-- Conclusion & Recommendations Area -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+            
+            <!-- Final Verdict -->
+            <div class="md:col-span-7 bg-slate-900 border border-slate-700 p-8 rounded-xl shadow-2xl relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-slate-700 rounded-full opacity-20 blur-2xl"></div>
+                <h2 class="text-2xl font-bold text-white mb-6">Итоговая характеристика</h2>
+                <div class="prose prose-invert max-w-none">
+                    <p class="text-lg mb-4">
+                        <strong class="text-indigo-400">NEGATIVE</strong> — это высокофункциональный социопат с выраженным нарциссизмом. Он обладает интеллектом для манипуляции социальными механизмами, но его моральное развитие остановилось на инструментальном уровне: <em class="text-slate-400">"Другие люди существуют для моих потребностей"</em>.
+                    </p>
+                    <p class="text-slate-300 mb-4">
+                        Он создает <strong>иллюзию сообщества</strong>, которая на деле является паутиной манипуляций. Каждый участник надеется "выиграть" в игре с лидером, не понимая, что правила изначально несправедливы.
+                    </p>
+                    <div class="bg-slate-800/50 p-4 rounded border-l-4 border-slate-600">
+                        <p class="text-sm font-mono text-slate-400">ПРОГНОЗ: Потенциал изменений минимален. Психотерапия встретит сопротивление. Без вмешательства — углубление патологии и социальная изоляция.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Plan -->
+            <div class="md:col-span-5 bg-gradient-to-br from-emerald-900/30 to-slate-900 border border-emerald-500/30 p-8 rounded-xl">
+                <h2 class="text-xl font-bold text-emerald-400 mb-6 flex items-center gap-2">
+                    <i data-lucide="shield-alert" class="w-6 h-6"></i>
+                    Протокол взаимодействия
+                </h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="bg-emerald-500/20 text-emerald-400 w-6 h-6 flex items-center justify-center rounded-full text-xs font-bold mt-0.5">1</span>
+                        <p class="text-sm text-slate-300"><strong>Игнорируйте комплименты.</strong> Это лишь инструмент входа в доверие.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="bg-emerald-500/20 text-emerald-400 w-6 h-6 flex items-center justify-center rounded-full text-xs font-bold mt-0.5">2</span>
+                        <p class="text-sm text-slate-300"><strong>Откажитесь от логики.</strong> Он ищет не истину, а победу в споре.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="bg-emerald-500/20 text-emerald-400 w-6 h-6 flex items-center justify-center rounded-full text-xs font-bold mt-0.5">3</span>
+                        <p class="text-sm text-slate-300"><strong>Серый камень.</strong> Минимизируйте реакции. Избегайте личных встреч и переписок тет-а-тет.</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="bg-emerald-500/20 text-emerald-400 w-6 h-6 flex items-center justify-center rounded-full text-xs font-bold mt-0.5">4</span>
+                        <p class="text-sm text-slate-300"><strong>Документируйте.</strong> Скриньте конфликты для защиты от газлайтинга.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <footer class="mt-12 text-center text-slate-600 text-xs font-mono pb-8">
+            <p>ПСИХО РАЗБОР ОТ ПАБЛО</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
